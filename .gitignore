@@ -25,3 +25,7 @@ config/my.ini
 config/httpd.conf
 config/my.ini
 redis/dump.rdb
+/instances
+PlanetbiruServer.db
+config.db
+/config
